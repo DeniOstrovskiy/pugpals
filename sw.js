@@ -1,6 +1,6 @@
 /* Офлайн-режим: игра кэшируется при первом открытии и дальше работает без интернета.
    При наличии сети тихо обновляется в фоне (обновление видно при следующем запуске). */
-const CACHE = 'pug-sophie-free-v4';
+const CACHE = 'pug-sophie-free-v6';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));

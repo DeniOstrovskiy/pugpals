@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
+<!-- Pug Pals (Sophie the Pug). All rights reserved, © 2026 Denis Ostrovskiy. Original: https://deniostrovskiy.github.io/pugpals/ -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <meta name="theme-color" content="#7ec8f5">
@@ -139,6 +140,7 @@ body.sys #pauseScr{font-family:system-ui,'Segoe UI','Noto Sans',sans-serif;font-
 #heartChip,#donBtn,#shopPlus,#restoreBtn{display:none!important}
 #menu #charBtn,#menu #shopBtn{font-size:clamp(13px,2.7vw,20px)!important;padding:13px 30px!important}#menu #helpRow{margin-top:18px!important;padding-bottom:6px}#menu .diffs:nth-last-child(2){margin-top:auto!important;padding-bottom:4px}#menu #helpBtn{font-size:clamp(12px,2.2vw,17px);padding:11px 38px}@media (max-height:340px){#menu #helpBtn{padding:5px 22px;font-size:10px}#menu #helpRow{margin-top:4px!important;padding-bottom:2px}#menu #charBtn,#menu #shopBtn{padding:6px 18px!important;font-size:12px!important}#menu #pickBtn{padding-top:4px;padding-bottom:4px}}@media (max-height:460px){#menu #charBtn,#menu #shopBtn{padding:9px 22px!important;font-size:clamp(12px,2.4vw,17px)!important}#menu #helpBtn{padding:8px 30px;font-size:clamp(11px,2vw,15px)}#menu #helpRow{margin-top:9px!important;padding-bottom:3px}}
 #wList{width:min(560px,94vw);max-height:62vh;overflow-y:auto}#wList p{text-align:center}
+#wm{position:fixed;left:0;right:0;bottom:2px;text-align:center;font:9px/1 monospace;color:#fff;opacity:.38;pointer-events:none;z-index:99999;letter-spacing:.3px;text-shadow:0 0 2px #000}
 </style>
 </head>
 <body>
@@ -208,6 +210,7 @@ body.sys #pauseScr{font-family:system-ui,'Segoe UI','Noto Sans',sans-serif;font-
 <div id="about" class="screen hidden"><h1 data-i="about"></h1><h2 id="aboutTitle"></h2>
   <div class="abcard"><p data-i="abS"></p><h3 data-i="abPugT"></h3><p data-i="abPug"></p><p class="abo" data-i="orig"></p></div>
   <button id="donBtn" class="easy" data-i="donBtn"></button>
+  <p class="abo" style="text-align:center">All rights reserved, © 2026 Denis Ostrovskiy</p>
   <div id="abLinks"><a id="lnkP" target="_blank" rel="noopener" data-i="pvT"></a><a id="lnkS" data-i="spT"></a></div>
   <button id="aboutBack" class="back2" data-i="back"></button>
 </div>
@@ -255,6 +258,8 @@ body.sys #pauseScr{font-family:system-ui,'Segoe UI','Noto Sans',sans-serif;font-
   <button id="shopBack" class="back2" data-i="back"></button>
 </div>
 
+<script>(function(){try{var h=location.hostname,A=["deniostrovskiy.github.io"],ok=!h||h==='localhost'||h==='127.0.0.1'||A.indexOf(h)>-1;
+if(!ok){document.documentElement.innerHTML='<body style="margin:0;background:#1d2a4a;color:#ffd84a;font:16px sans-serif;display:flex;align-items:center;justify-content:center;height:100vh;text-align:center;padding:20px"><div>Pug Pals &copy; 2026 Denis Ostrovskiy<br><br>The original game is here:<br><a style="color:#fff" href="https://deniostrovskiy.github.io/pugpals/">https://deniostrovskiy.github.io/pugpals/</a></div></body>';throw new Error('host');}}catch(e){if(e&&e.message==='host')throw e;}})();</script>
 <script>
 const FREE_BUILD=true; // бесплатная версия: все уровни, без сердец, все нарядыtry{if(navigator.maxTouchPoints>0||'ontouchstart' in window||(window.Capacitor&&Capacitor.isNativePlatform&&Capacitor.isNativePlatform()))document.documentElement.classList.add('touch')}catch(e){}</script>
 <script>
@@ -1885,5 +1890,6 @@ updCont();
 if(hasChar) show('menu'); else drawCharPrev();
 })();
 </script>
+<div id="wm">All rights reserved, © 2026 Denis Ostrovskiy</div>
 </body>
 </html>

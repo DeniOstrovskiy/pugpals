@@ -57,9 +57,13 @@
 
 В разделе с кубком есть вкладка **«Мир»** — общая таблица лидеров (топ-50). Туда автоматически отправляются **только имя вашего пса и лучший счёт** (с достигнутым уровнем и случайным анонимным идентификатором устройства). Никаких других данных не собирается: ни почты, ни настоящего имени, ни аккаунтов. Чтобы не светиться в таблице, дайте псу любое вымышленное имя.
 
+## Авторские права
+
+**All rights reserved, © 2026 Denis Ostrovskiy.** Играть можно по официальной ссылке выше. Копировать, размещать на других сайтах, изменять и распространять игру без письменного разрешения автора нельзя (подробнее в файле [LICENSE](LICENSE)). Игра проверяет адрес, с которого запущена, и на чужих сайтах не работает.
+
 ## Для разработчиков
 
-Игра — один файл `index.html` без внешних библиотек: графика и звуки рисуются и синтезируются кодом, шрифт Public Pixel (CC0). Для публикации достаточно положить файлы из репозитория на любой статический хостинг (например, GitHub Pages).
+Игра — один файл `index.html` без внешних библиотек: графика и звуки рисуются и синтезируются кодом, шрифт Public Pixel (CC0). Исходный код опубликован только для запуска игры на официальном адресе, см. лицензию.
 
 ---
 
@@ -77,3 +81,5 @@
 **Help real pugs:** the **“♥ Help real pugs”** button in the main menu links to the page of *Stowarzyszenie Mopsy w Potrzebie*, a non-profit in Poland that treats, rehabilitates and rehomes pugs, many of them neglected or abused: https://www.ratujemyzwierzaki.pl/mopsywpotrzebie
 
 The button exists to draw attention to the association's work and help it. The game's author is not affiliated with the association and has no agreement with it; it is simply a link to their public fundraising page. No money goes to the author: all donations go directly to the organization.
+
+© 2026 Denis Ostrovskiy. All rights reserved.
